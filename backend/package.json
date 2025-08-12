@@ -1,0 +1,33 @@
+{
+  "name": "code_editor",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@clerk/clerk-sdk-node": "^4.13.23",
+    "@clerk/express": "^1.7.14",
+    "@prisma/client": "^6.13.0",
+    "chokidar": "^3.6.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dockerode": "^4.0.7",
+    "dotenv": "^17.2.1",
+    "express": "^4.19.2",
+    "node-pty": "^1.0.0",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^2.5.0",
+    "websockets": "^0.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "prisma": "^6.13.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
